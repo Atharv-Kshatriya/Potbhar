@@ -1,6 +1,4 @@
 node_modules/
-frontend/node_modules/
-backend/node_modules/
 
 dist/
 build/
@@ -19,3 +17,7 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# Local databases (created and seeded on first run)
+*.db
+*.sqlite3

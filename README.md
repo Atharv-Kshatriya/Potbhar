@@ -46,20 +46,23 @@ Run the API and Vite frontend in separate terminals for local development:
 
 ### 1. Backend Server
 ```bash
-cd potbhar/backend
+cd backend
 # (Virtual environment or global Python 3.11)
+pip install -r requirements.txt
 python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 - **API Base URL**: `http://127.0.0.1:8000/api/v1`
 - **Interactive Swagger Docs**: `http://127.0.0.1:8000/docs`
 - **ReDoc**: `http://127.0.0.1:8000/redoc`
+- On first start the API creates a local SQLite database (`backend/potbhar.db`) and seeds the demo accounts below. The file is git-ignored.
 
 ### 2. Frontend Development Server
+From the repository root:
 ```bash
-cd potbhar/frontend
+npm install
 npm run dev
 ```
-- **Web App**: `http://localhost:5173/`
+- **Web App**: `http://localhost:3000/` (Vite proxies `/api` to the backend on port 8000)
 
 ---
 
